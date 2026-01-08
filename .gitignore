@@ -1,0 +1,13 @@
+# Whitelist style .gitignore
+# Ignore everything by default
+/*
+
+# Allow traversing into directories
+!*/
+
+# Explicitly track documentation and scripts anywhere
+!**/*.md
+!**/*.py
+
+# Track the .gitignore itself
+!/.gitignore
